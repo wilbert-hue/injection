@@ -1,28 +1,41 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Container Volume": {
+      "Up to 2 mL": {},
+      "3 mL to 5 mL": {},
+      "6 mL to 10 mL": {},
+      "11 mL to 20 mL": {},
+      "21 mL to 100 mL": {},
+      "Above 100 mL": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Container Type": {
+      "Ampoules": {},
+      "Vials": {},
+      "Blow-Fill-Seal Single-Dose Containers": {},
+      "Plastic Bottles": {},
+      "Flexible Bags": {},
+      "Pharmacy Bulk Packages": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Material Type": {
+      "Glass": {},
+      "Plastic / LDPE": {},
+      "Others (Non-PVC Flexible Packaging, etc.)": {}
+    },
+    "By Application": {
+      "Drug Reconstitution": {},
+      "Drug Dilution": {},
+      "Injectable Preparation": {},
+      "Lyophilized Drug Solvent": {},
+      "Compounding Use": {},
+      "Others (Clinical Trial / Pharma Manufacturing Use, etc.)": {}
     },
     "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+      "Hospitals": {},
+      "Clinics": {},
+      "Pharmaceutical Companies": {},
+      "Biotechnology Companies": {},
+      "CDMOs": {},
+      "Others (Compounding Pharmacies, etc.)": {}
     },
     "By Region": {
       "North America": {
